@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://astroxabi.github.io/sitemap.xml
