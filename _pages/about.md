@@ -2,33 +2,31 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ph.D. candidate in Computational Astrophysics at <a href="https://citic.udc.es/">CITIC</a>, Universidade da Coruña
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # set to false for a square photo
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>CITIC, Universidade da Coruña</p>
+    <p>Campus de Elviña s/n</p>
+    <p>15071 A Coruña, Spain</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true # shows papers marked selected={true} in papers.bib
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an astrophysicist working on Galactic dynamics, white dwarfs and machine learning for large surveys. I am doing my Ph.D. at the Universidade da Coruña with an FPI fellowship, advised by Minia Manteiga (UDC) and Eva Villaver (IAC), and I expect to finish in the winter of 2027/28.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+White dwarfs are the remnants that stars like the Sun leave behind. Some of them are polluted by pieces of their own planetary systems, which lets us study what those planets were made of. I search for these stars, and for their hidden companions, in data from the _Gaia_ and _Euclid_ space missions. I also study how close encounters between stars, and the tides inside star clusters, can send planetary material towards a white dwarf. With the same tools I have traced the past paths of molecular clouds and of the interstellar comet 3I/ATLAS.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I am a member of the _Gaia_ Data Processing and Analysis Consortium (DPAC) and of the Euclid Consortium, where I led the Data Release 1 paper on white dwarf companions. I also enjoy sharing astronomy with the public, on the radio, in talks and at the telescope.
+
+See my [publications](/publications/), my [CV](/cv/) or my papers on [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-5797-252X).
