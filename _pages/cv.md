@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 description: A short version of my CV. The PDF has the full details.
 nav: true
-nav_order: 3
+nav_order: 5
 ---
 
 **[Download the full CV (PDF)](/assets/pdf/cv.pdf)**

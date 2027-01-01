@@ -27,6 +27,6 @@ I am an astrophysicist working on Galactic dynamics, white dwarfs and machine le
 
 White dwarfs are the remnants that stars like the Sun leave behind. Some of them are polluted by pieces of their own planetary systems, which lets us study what those planets were made of. I search for these stars, and for their hidden companions, in data from the _Gaia_ and _Euclid_ space missions. I also study how close encounters between stars, and the tides inside star clusters, can send planetary material towards a white dwarf. With the same tools I have traced the past paths of molecular clouds and of the interstellar comet 3I/ATLAS.
 
-I am a member of the _Gaia_ Data Processing and Analysis Consortium (DPAC) and of the Euclid Consortium, where I led the Data Release 1 paper on white dwarf companions. I also enjoy sharing astronomy with the public, on the radio, in talks and at the telescope.
+I am a member of the _Gaia_ Data Processing and Analysis Consortium (DPAC) and of the Euclid Consortium, where I led the Data Release 1 paper on white dwarf companions. I also enjoy [sharing astronomy with the public](/outreach/), on the radio, in talks and at the telescope.
 
-See my [publications](/publications/), my [CV](/cv/) or my papers on [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-5797-252X).
+See my [publications](/publications/), my [code and catalogs](/code/), my [CV](/cv/) or my papers on [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-5797-252X).
