@@ -5,9 +5,9 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Xabier
 middle_name:
-last_name: Pérez-Couto
+last_name: Pérez Couto
 contact_note: >
-  The best way to reach me is by email.
+  The best way to reach me is by email: xabier<dot>perez<dot>couto<at>udc<dot>gal
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Xabier Pérez-Couto, Ph.D. candidate in Computational Astrophysics at CITIC, Universidade da Coruña.
 footer_text: >
