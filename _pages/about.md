@@ -8,7 +8,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # set to false for a square photo
-  more_info: >
+  more_info: / >
     <p>CITIC, Universidade da Coruña</p>
     <p>Campus de Elviña s/n</p>
     <p>15071 A Coruña, Spain</p>
