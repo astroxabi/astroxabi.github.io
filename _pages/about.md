@@ -26,4 +26,4 @@ White dwarfs are the remnants that stars like the Sun leave behind. Some of them
 
 I am a member of the _Gaia_ Data Processing and Analysis Consortium (DPAC) and of the Euclid Consortium, where I led the [search for cool companions to white dwarfs](https://arxiv.org/abs/2611.36036) in the first data release (DR1). I am now extending my interests to the link between exoplanets and Galactic dynamics.
 
-I enjoy [sharing astronomy with the public](/outreach/), on the radio, in talks and at the telescope. On weekends, I either become a bookworm or head out to the mountains for a hike; I live in Galicia, so the rain usually decides.
+I enjoy [sharing astronomy with the public](/outreach/), on the radio, in talks and at the telescope. On weekends, I either become a bookworm or head out to the mountains for a hike; I'm from [Galicia](https://en.wikipedia.org/wiki/Galicia_(Spain)), so the rain usually decides.
